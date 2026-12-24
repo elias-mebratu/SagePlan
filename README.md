@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # SagePlan
 
 An intelligent academic advising and course planning
