@@ -1,0 +1,26 @@
+[
+    {
+        "id": "PO-CSCI140",
+        "code": "CSCI140 PO",
+        "title": "Algorithms",
+        "college": "Pomona",
+        "department": "Computer Science",
+        "credits": 1,
+        "catalog_year": "2026-2027",
+        "prerequisites": {
+            "operator": "OR",
+            "requirements": [
+                {
+                    "operator": "AND",
+                    "requirements": ["PO-CSCI054", "PO-CSCI062"]
+                },
+                {
+                    "operator": "AND",
+                    "requirements": ["HM-CSCI070", "HM-MATH055"]
+                }
+            ]
+        },
+        "source": "https://catalog.pomona.edu/courses/CSCI140%20PO/grading-and-requirements-y0gnW",
+        "verified": true
+    }
+]
