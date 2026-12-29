@@ -1,5 +1,6 @@
 from src.course_service import build_course_index, find_course_fast
 
+
 def test_find_existing_course():
     courses = [
         {
@@ -41,6 +42,4 @@ def test_find_lowercase_course():
     result = find_course_fast(course_index, "csci140 po")
 
     assert result["title"] == "Algorithms"
-    
-
     
